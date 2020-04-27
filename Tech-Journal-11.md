@@ -12,3 +12,9 @@
 12. Right click your server and select "properties", and then navigate to the "Trusts" tab. 
 13. Select New Trust > Next > enter your parnter's domain name, and choose "Forest". Select two-way trust with only configuring your own side, enter a desired password, and then send the trust out. Your partner must do the same. Once both sides have done this, the two domains will be able to communicate. 
 14. Using CMD, ping your partners trust, and you should see a response. Use nslookup command to confirm. 
+
+Microsoft LAPS
+Microsoft LAPS is a password manager tool that uses active directory to rotate and overlook passwords for local admins on windows systems. This requires admins to all use complex and unique passwords, making attackers unable to access entire networks if being successful in obtaining one admin's credentials. A basic overview of how to install and implement To LAPS into your own system:
+1. Installation of Group Policy Client Side Extension on all management computers and computers being managed.
+2. Update permissions in AD and add the schema extension via Powershell.
+3. Configure group policy.
