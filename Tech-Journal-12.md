@@ -1,0 +1,5 @@
+1. Open Server Manager AD DS, right click your server and select "Active Directory Users and Groups".
+2. Right click "Users" and create a new group. Name it "Help Desk". Once created, right click "Help Desk" and select the members tab. Add your non-privileged account to this group. 
+3. Right click "Users" and choose "Delegate Control..." add your group Help Desk, and click "Next". Check off "reset user passwords and force password change at next login". Select "next" and then "Finish".
+4. Right click your domain and choose "Delegate Control..." add your group Help Desk, and click "Next". Check off "Join a computer to the domain", and select "next". Select "finish". 
+5. Launch "run". type "gpmc.msc", and click "ok". yourdomain.local > domain controllers > default domain controllers policy, right click "edit". Computer Configuration > Policies > Windows Settings > Security Settings > Local Policies > User Rights Assignments, right click "Add workstations to domain" and select "properties". Remove authenticated users from the group.
